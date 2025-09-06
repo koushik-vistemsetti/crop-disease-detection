@@ -1,0 +1,7 @@
+DiseaseName,MinIntensity,MaxIntensity,Description,Remedy
+Bacterial Blight,0,60,"Dark spots with water-soaked appearance","Use copper-based fungicide"
+Powdery Mildew,61,120,"Grayish-white powdery patches","Apply sulfur-based fungicide"
+Leaf Rust,121,160,"Reddish-brown lesions on leaves","Use fungicide with triazole"
+Leaf Spot,161,200,"Brown or black lesions on leaves","Use a broad-spectrum fungicide"
+Unknown,201,255,"No known matching disease","Consult an expert"
+
